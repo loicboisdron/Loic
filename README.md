@@ -1,18 +1,15 @@
-# Hello, GitHub! 👋
+# Hi, I'm Loïc 👋
 
-I'm Loïc, a Product Manager.
+**Senior Product Manager & Service Designer | AI Product Builder**
 
-## About me
-- 🌎 I'm based in London
-- 💼 I work on AI Observability
-- 🤖 I'm interested in learning about AI Product Management
-- 🚀 My favorite product is Claude
+I design services and build AI-powered products, from user research to working prototypes.
 
-## My goal
-I want to use GitHub to save all my skills, agents, etc.
+## 🚀 What I'm building
+- Agent Pass – A banking-app feature that lets customers give AI agents spending access, with limits the bank enforces.
+- Experiments with AI agents and Claude Code skills for product teams
 
-## Connect with me
+## 🧰 Background
+Capgemini · BBC Studios · Financial Conduct Authority · bp
+
+## 📫 Find me
 www.linkedin.com/in/loicboisdron
-
-
-Inspired by [AI Product Academy](https://github.com/marilynika/ai-product-academy-toolkit).
